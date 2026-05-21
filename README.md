@@ -44,5 +44,5 @@ Aqui estão as principais tecnologias que utilizo nos meus estudos e projetos:
 ---
 
 ### 📫 Como me encontrar
-- 💼 LinkedIn: [linkedin.com/in/matheus](www.linkedin.com/in/matheus-mizobe-74093831b)
+- 💼 LinkedIn: [www.linkedin.com/in/matheus-mizobe-74093831b](www.linkedin.com/in/matheus-mizobe-74093831b)
 - 📧 E-mail: [matheusmizobe25@gmail.com](mailto:matheusmizobe25@gmail.com)
